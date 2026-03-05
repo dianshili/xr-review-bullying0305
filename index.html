@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>XR Review | Bullying 0305</title>
+  <meta name="description" content="XR Review Bullying 0305 - GitHub Pages demo site" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&family=Noto+Serif+SC:wght@500;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-a: #f6f1e7;
+      --bg-b: #f8dcb8;
+      --ink: #0f172a;
+      --muted: #334155;
+      --accent: #cd5c08;
+      --card: rgba(255, 255, 255, 0.72);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: "Manrope", sans-serif;
+      color: var(--ink);
+      background:
+        radial-gradient(1200px 600px at -10% -10%, rgba(255, 255, 255, 0.72), transparent 55%),
+        radial-gradient(900px 500px at 110% 10%, rgba(255, 182, 118, 0.35), transparent 55%),
+        linear-gradient(140deg, var(--bg-a), var(--bg-b));
+      display: grid;
+      place-items: center;
+      padding: 24px;
+    }
+    .frame {
+      width: min(920px, 100%);
+      background: var(--card);
+      border: 1px solid rgba(255, 255, 255, 0.8);
+      border-radius: 24px;
+      backdrop-filter: blur(6px);
+      box-shadow: 0 22px 50px rgba(15, 23, 42, 0.15);
+      overflow: hidden;
+      transform: translateY(16px);
+      opacity: 0;
+      animation: rise 700ms ease forwards;
+    }
+    @keyframes rise {
+      to {
+        transform: translateY(0);
+        opacity: 1;
+      }
+    }
+    header {
+      padding: 32px 28px 8px;
+    }
+    .eyebrow {
+      display: inline-block;
+      border: 1px solid rgba(205, 92, 8, 0.35);
+      color: var(--accent);
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 13px;
+      padding: 6px 12px;
+      background: rgba(255, 255, 255, 0.7);
+    }
+    h1 {
+      margin: 14px 0 8px;
+      font-family: "Noto Serif SC", serif;
+      font-size: clamp(1.8rem, 4vw, 2.9rem);
+      line-height: 1.2;
+      letter-spacing: 0.2px;
+    }
+    .sub {
+      margin: 0;
+      color: var(--muted);
+      font-size: 1.02rem;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+      padding: 22px 28px 30px;
+    }
+    .card {
+      background: rgba(255, 255, 255, 0.86);
+      border: 1px solid rgba(148, 163, 184, 0.22);
+      border-radius: 16px;
+      padding: 14px;
+      transform: translateY(12px);
+      opacity: 0;
+      animation: rise 500ms ease forwards;
+    }
+    .card:nth-child(2) { animation-delay: 120ms; }
+    .card:nth-child(3) { animation-delay: 220ms; }
+    .card h2 {
+      margin: 0 0 8px;
+      font-size: 1rem;
+      color: #7c2d12;
+    }
+    .card p {
+      margin: 0;
+      color: var(--muted);
+      line-height: 1.6;
+      font-size: 0.95rem;
+    }
+    footer {
+      border-top: 1px dashed rgba(148, 163, 184, 0.45);
+      padding: 14px 28px 20px;
+      color: #475569;
+      font-size: 0.9rem;
+    }
+    @media (max-width: 760px) {
+      .grid { grid-template-columns: 1fr; }
+      header { padding: 28px 20px 4px; }
+      .grid { padding: 18px 20px 24px; }
+      footer { padding: 12px 20px 18px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="frame">
+    <header>
+      <span class="eyebrow">GitHub Pages</span>
+      <h1>XR Review: Bullying 0305</h1>
+      <p class="sub">仓库已上线为静态网站，可通过公网地址访问并持续更新内容。</p>
+    </header>
+    <section class="grid">
+      <article class="card">
+        <h2>站点状态</h2>
+        <p>当前为 GitHub Pages 部署版本，使用 `main` 分支根目录作为发布源。</p>
+      </article>
+      <article class="card">
+        <h2>适配范围</h2>
+        <p>页面为响应式布局，适配桌面与移动端浏览器。</p>
+      </article>
+      <article class="card">
+        <h2>下一步</h2>
+        <p>你可以继续在这个仓库添加更多页面、数据和交互脚本。</p>
+      </article>
+    </section>
+    <footer>Repo: <strong>xr-review-bullying0305</strong> · Published with GitHub Pages</footer>
+  </main>
+</body>
+</html>
